@@ -96,6 +96,10 @@ dl{display:block;font-size:14px}dd{margin-bottom:10px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{header,footer{display:none}.layout{display:block}aside{position:static}.photo{display:none}article,.entry{break-inside:avoid}}
 .author-name{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.under-review{margin-top:18px;font-size:15px}
+.under-review article+article{margin-top:12px}
+.under-review span,.under-review p+p{font-size:14px;color:var(--muted)}
+.under-review p+p{margin-top:2px}
 </style>
 </head>
 <body id="top">
@@ -129,7 +133,7 @@ dl{display:block;font-size:14px}dd{margin-bottom:10px}
 <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="2"/><path d="M9 9h6v6H9zM9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3"/></svg>
 <div>
 <h3>System Software and Performance Optimization</h3>
-<p>Hardware-aware software design, parallel processing, and resource management</p>
+<p>Hardware-aware software design, performance optimization across the system stack, and accelerator-based computing</p>
 </div>
 </article>
 
@@ -175,6 +179,16 @@ dl{display:block;font-size:14px}dd{margin-bottom:10px}
 <p><strong><span class="author-name">Hyungsun Yoo</span></strong>, Kihwan Kim, Junghyun Ryu, Hongsu Byun, Myungcheol Lee, Jinchun Choi, Youngjae Kim</p>
 <p class="venue"><em>Korea Software Congress</em> <strong>(KSC 2024)</strong> <a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12042194">DBpia <svg viewBox="0 0 12 12" style="width:.75em;height:.75em" aria-hidden="true"><path d="M2 10L10 2M3 2H10V9" stroke="currentColor" fill="none"/></svg></a></p></article>
 <p class="note">† Co-first authors with equal contribution.</p>
+<div class="under-review">
+<article>
+<p>[Title withheld for double-blind review]. <span>(Under Review, Co-author)</span></p>
+<p><em>Keywords:</em> LLM Inference, KV Cache Management, DPU</p>
+</article>
+<article>
+<p>[Title withheld for double-blind review]. <span>(Under Review, Co-author)</span></p>
+<p><em>Keywords:</em> LLM Inference, DAOS, GPUDirect</p>
+</article>
+</div>
 </section>
 <section id="projects"><h2>Research projects</h2>
 <article class="entry"><div class="row"><h3 lang="ko">AI 연산에 특화된 데이터 경로 최적화 초고대역폭 병렬 스토리지 SW 솔루션 개발</h3><span class="date">Apr 2026 – Present</span></div>
